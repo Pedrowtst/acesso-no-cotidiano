@@ -1,0 +1,57 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Acessibilidade na internet | Acesso no cotidiano</title>
+  <meta name="description" content="Em um site acessível, a pessoa consegue encontrar a informação e usar os controles mesmo quando navega sem mouse ou com um leitor de tela.">
+  <link rel="stylesheet" href="assets/estilos.css">
+  <script src="assets/contraste.js" defer></script>
+</head>
+<body>
+  <a class="pular" href="#conteudo">Ir para o conteúdo</a>
+  <header class="cabecalho">
+    <div class="container barra">
+      <span class="marca">Acesso no cotidiano</span>
+      <nav aria-label="Menu principal">
+        <ul class="menu">
+          <li><a href="index.html">Início</a></li>
+          <li><a href="ruas.html">Ruas</a></li>
+          <li><a href="comunicacao.html">Comunicação</a></li>
+          <li><a href="escola.html">Escola</a></li>
+          <li><a href="internet.html" aria-current="page">Internet</a></li>
+          <li><a href="acessibilidade.html">Acessibilidade</a></li>
+        </ul>
+      </nav>
+      <button class="contraste" id="alternar-contraste" type="button" aria-pressed="false" hidden>Alto contraste</button>
+    </div>
+  </header>
+  <main id="conteudo" class="container artigo" tabindex="-1">
+    <article>
+      <h1>Acessibilidade na internet</h1>
+      <p class="introducao">Em um site acessível, a pessoa consegue encontrar a informação e usar os controles mesmo quando navega sem mouse ou com um leitor de tela.</p>
+      <section>
+        <h2>Navegar pelo teclado</h2>
+        <p>Use Tab para passar pelos links e botões, Shift + Tab para voltar e Enter para abrir um link. O contorno de foco mostra qual elemento está ativo. Neste guia, o primeiro Tab revela o link que leva direto ao conteúdo.</p>
+      </section>
+      <section>
+        <h2>Ler e entender a página</h2>
+        <p>Títulos organizados ajudam a localizar os assuntos. Um link com nome descritivo indica o destino. O texto alternativo descreve a informação de uma imagem para quem usa leitor de tela. O contraste ajuda a distinguir letras, controles e fundo.</p>
+      </section>
+      <section class="exemplo">
+        <h2>Um link para o calendário</h2>
+        <p>Em um aviso da escola, o rótulo “Consultar o calendário escolar” diz o que será aberto. A expressão “Clique aqui” só faz sentido se a pessoa ler o restante do aviso.</p>
+      </section>
+    </article>
+    <div class="leitura-seguinte">
+      <a href="acessibilidade.html">Veja os recursos de acessibilidade deste site</a>
+    </div>
+  </main>
+  <footer class="rodape">
+    <div class="container">
+      <p>TDE de Programação Web</p>
+      <a href="acessibilidade.html">Acessibilidade e fontes</a>
+    </div>
+  </footer>
+</body>
+</html>

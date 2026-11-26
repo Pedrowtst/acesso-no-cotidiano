@@ -1,0 +1,72 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Acessibilidade no dia a dia | Acesso no cotidiano</title>
+  <meta name="description" content="Exemplos de acessibilidade nas ruas, na comunicação, na escola e na internet.">
+  <link rel="stylesheet" href="assets/estilos.css">
+  <script src="assets/contraste.js" defer></script>
+</head>
+<body>
+  <a class="pular" href="#conteudo">Ir para o conteúdo</a>
+  <header class="cabecalho">
+    <div class="container barra">
+      <span class="marca">Acesso no cotidiano</span>
+      <nav aria-label="Menu principal">
+        <ul class="menu">
+          <li><a href="index.html" aria-current="page">Início</a></li>
+          <li><a href="ruas.html">Ruas</a></li>
+          <li><a href="comunicacao.html">Comunicação</a></li>
+          <li><a href="escola.html">Escola</a></li>
+          <li><a href="internet.html">Internet</a></li>
+          <li><a href="acessibilidade.html">Acessibilidade</a></li>
+        </ul>
+      </nav>
+      <button class="contraste" id="alternar-contraste" type="button" aria-pressed="false" hidden>Alto contraste</button>
+    </div>
+  </header>
+  <main id="conteudo" tabindex="-1">
+    <section class="abertura">
+      <div class="container abertura-grade">
+        <div>
+          <h1>Acessibilidade no dia a dia</h1>
+          <p>Uma calçada livre, um aviso por escrito e um site que funciona pelo teclado ajudam mais pessoas a circular, se informar e participar com autonomia.</p>
+          <a class="botao-link" href="#temas">Ver os temas</a>
+        </div>
+        <figure>
+          <img src="assets/parque-do-coco.webp" width="1040" height="1252" alt="Faixa de piso tátil amarelo acompanha a curva do caminho, com corrimão à esquerda.">
+          <figcaption>Parque do Cocó, em Fortaleza (CE). <a href="acessibilidade.html#fotos">Crédito da foto</a></figcaption>
+        </figure>
+      </div>
+    </section>
+    <section class="container temas" id="temas" tabindex="-1">
+      <h2>Explore os temas</h2>
+      <ul class="temas-lista">
+        <li class="tema">
+          <h3><a href="ruas.html">Nas ruas</a></h3>
+          <p>Calçadas, travessias e entradas que permitem completar um trajeto.</p>
+        </li>
+        <li class="tema">
+          <h3><a href="comunicacao.html">Na comunicação</a></h3>
+          <p>Atendimento direto e avisos em mais de um formato.</p>
+        </li>
+        <li class="tema">
+          <h3><a href="escola.html">Na escola</a></h3>
+          <p>Materiais, atividades e espaços que permitem participar da aula.</p>
+        </li>
+        <li class="tema">
+          <h3><a href="internet.html">Na internet</a></h3>
+          <p>Leitura em tela, links claros e navegação pelo teclado.</p>
+        </li>
+      </ul>
+    </section>
+  </main>
+  <footer class="rodape">
+    <div class="container">
+      <p>TDE de Programação Web</p>
+      <a href="acessibilidade.html">Acessibilidade e fontes</a>
+    </div>
+  </footer>
+</body>
+</html>

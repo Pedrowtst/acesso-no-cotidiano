@@ -1,0 +1,72 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Acessibilidade deste site | Acesso no cotidiano</title>
+  <meta name="description" content="O guia aplica práticas do curso eMAG Conteudista. Veja como usar os recursos e onde consultar as referências.">
+  <link rel="stylesheet" href="assets/estilos.css">
+  <script src="assets/contraste.js" defer></script>
+</head>
+<body>
+  <a class="pular" href="#conteudo">Ir para o conteúdo</a>
+  <header class="cabecalho">
+    <div class="container barra">
+      <span class="marca">Acesso no cotidiano</span>
+      <nav aria-label="Menu principal">
+        <ul class="menu">
+          <li><a href="index.html">Início</a></li>
+          <li><a href="ruas.html">Ruas</a></li>
+          <li><a href="comunicacao.html">Comunicação</a></li>
+          <li><a href="escola.html">Escola</a></li>
+          <li><a href="internet.html">Internet</a></li>
+          <li><a href="acessibilidade.html" aria-current="page">Acessibilidade</a></li>
+        </ul>
+      </nav>
+      <button class="contraste" id="alternar-contraste" type="button" aria-pressed="false" hidden>Alto contraste</button>
+    </div>
+  </header>
+  <main id="conteudo" class="container artigo" tabindex="-1">
+    <article>
+      <h1>Acessibilidade deste site</h1>
+      <p class="introducao">O guia aplica práticas do curso eMAG Conteudista. Veja como usar os recursos e onde consultar as referências.</p>
+      <section>
+        <h2>Recursos de navegação e leitura</h2>
+        <ul>
+          <li><strong>Teclado:</strong> pressione Tab ao abrir a página. Quando aparecer “Ir para o conteúdo”, pressione Enter para pular o menu. Use Shift + Tab para voltar entre os elementos.</li>
+          <li><strong>Alto contraste:</strong> use o botão no cabeçalho para alternar as cores. Quando o navegador permite, a preferência é mantida entre páginas.</li>
+          <li><strong>Ampliação:</strong> use o zoom do navegador. A página se reorganiza para manter a leitura quando a largura disponível diminui.</li>
+          <li><strong>Leitor de tela:</strong> as páginas têm títulos, regiões de navegação identificadas e descrições nas fotos. O menu indica a página atual.</li>
+        </ul>
+      </section>
+      <section>
+        <h2>Fontes consultadas</h2>
+        <ul>
+          <li><a href="https://repositorio.enap.gov.br/items/7c5311dd-f66f-4573-957c-860334c16870">Curso eMAG Conteudista, módulos 1 e 2 (Enap)</a></li>
+          <li><a href="https://www.gov.br/governodigital/pt-br/acessibilidade-e-usuario/acessibilidade-digital/eMAGv31.pdf">Modelo de Acessibilidade em Governo Eletrônico 3.1 (PDF)</a></li>
+          <li><a href="https://www.w3.org/TR/WCAG22/">Diretrizes de Acessibilidade para Conteúdo Web 2.2 (W3C, em inglês)</a></li>
+          <li><a href="https://www2.camara.leg.br/legin/fed/lei/2015/lei-13146-6-julho-2015-781174-norma-pl.html">Lei Brasileira de Inclusão da Pessoa com Deficiência</a></li>
+          <li><a href="https://www.gov.br/mdh/pt-br/assuntos/noticias/2026/defeso-eleitoral/agosto/acessibilidade-e-direito-entenda-as-barreiras-que-afetam-o-cotidiano-das-pessoas-com-deficiencia">Barreiras de acessibilidade no cotidiano (Ministério dos Direitos Humanos e da Cidadania)</a></li>
+        </ul>
+      </section>
+      <section id="fotos">
+        <h2>Créditos das fotos</h2>
+        <ul>
+          <li><a href="https://commons.wikimedia.org/wiki/File:Caminho_Coc%C3%B3_Tarde.jpg">Caminho no Parque do Cocó</a>, de Ruan moreira, via Wikimedia Commons. Imagem redimensionada e exibida com recorte.</li>
+          <li><a href="https://commons.wikimedia.org/wiki/File:Acessibilidade_Terminal_Messejana.jpg">Terminal da Messejana</a>, de Ruan moreira, via Wikimedia Commons. Imagem convertida para WebP.</li>
+        </ul>
+        <p>As duas fotos são distribuídas sob a <a href="https://creativecommons.org/licenses/by-sa/4.0/deed.pt-br">licença Creative Commons BY-SA 4.0</a>.</p>
+      </section>
+    </article>
+    <div class="leitura-seguinte">
+      <a href="index.html">Voltar à página inicial</a>
+    </div>
+  </main>
+  <footer class="rodape">
+    <div class="container">
+      <p>TDE de Programação Web</p>
+      <a href="index.html">Início do guia</a>
+    </div>
+  </footer>
+</body>
+</html>
