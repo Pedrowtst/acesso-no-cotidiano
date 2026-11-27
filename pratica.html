@@ -1,0 +1,114 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Na prática | Acesso no cotidiano</title>
+  <meta name="description" content="Atividade com três situações sobre acessibilidade no dia a dia.">
+  <link rel="stylesheet" href="assets/estilos.css">
+  <script src="assets/contraste.js" defer></script>
+  <script src="assets/atividade.js" defer></script>
+</head>
+<body>
+  <a class="pular" href="#conteudo">Ir para o conteúdo</a>
+  <header class="cabecalho">
+    <div class="container barra">
+      <span class="marca">Acesso no cotidiano</span>
+      <nav aria-label="Menu principal">
+        <ul class="menu">
+          <li><a href="index.html">Início</a></li>
+          <li><a href="ruas.html">Ruas</a></li>
+          <li><a href="comunicacao.html">Comunicação</a></li>
+          <li><a href="escola.html">Escola</a></li>
+          <li><a href="internet.html">Internet</a></li>
+          <li><a href="pratica.html" aria-current="page">Na prática</a></li>
+          <li><a href="acessibilidade.html">Acessibilidade</a></li>
+        </ul>
+      </nav>
+      <button class="contraste" id="alternar-contraste" type="button" aria-pressed="false" hidden>Alto contraste</button>
+    </div>
+  </header>
+  <main id="conteudo" class="container artigo atividade" tabindex="-1">
+    <h1>Na prática</h1>
+    <p class="introducao">Pense em como remover a barreira em cada situação e confira a explicação.</p>
+    <noscript><p>Abra a solução em cada situação para conferir a explicação.</p></noscript>
+    <p class="andamento" id="andamento" hidden></p>
+
+    <article class="situacao">
+      <h2 tabindex="-1" aria-describedby="andamento">Uma mudança de sala</h2>
+      <p>A sala da aula mudou e o aviso foi dado em voz alta no corredor. Parte da turma ainda está a caminho.</p>
+      <form hidden>
+        <fieldset>
+          <legend>Qual opção deixa o aviso mais acessível?</legend>
+          <label class="opcao"><input type="radio" name="resposta" value="repetir" required> Repetir o aviso em voz alta mais tarde.</label>
+          <label class="opcao"><input type="radio" name="resposta" value="correta"> Escrever o horário, o bloco e a sala no canal da turma.</label>
+          <label class="opcao"><input type="radio" name="resposta" value="foto"> Mandar só uma foto da nova porta, sem escrever a sala.</label>
+        </fieldset>
+        <button class="botao-link" type="submit">Conferir resposta</button>
+      </form>
+      <h3 class="retorno" tabindex="-1" aria-describedby="solucao-mudanca" hidden>Resultado da resposta</h3>
+      <details class="solucao">
+        <summary>Ver a solução</summary>
+        <p id="solucao-mudanca">O aviso por escrito pode ser consultado por quem não ouviu o anúncio. Horário, bloco e sala deixam claro quando e para onde ir.</p>
+        <p><a href="comunicacao.html">Leia sobre avisos acessíveis</a></p>
+      </details>
+      <button class="botao-link avancar" type="button" hidden>Próxima situação</button>
+    </article>
+
+    <article class="situacao">
+      <h2 tabindex="-1" aria-describedby="andamento">Uma travessia bloqueada</h2>
+      <p>Um cavalete de divulgação ocupa o rebaixamento da calçada, bem no começo da faixa de pedestres.</p>
+      <form hidden>
+        <fieldset>
+          <legend>O que resolve o problema nesse ponto?</legend>
+          <label class="opcao"><input type="radio" name="resposta" value="sinalizar" required> Colocar uma placa avisando que o rebaixamento está bloqueado.</label>
+          <label class="opcao"><input type="radio" name="resposta" value="desviar"> Indicar o outro lado da rua como alternativa.</label>
+          <label class="opcao"><input type="radio" name="resposta" value="correta"> Mover o cavalete para fora da passagem e liberar a travessia.</label>
+        </fieldset>
+        <button class="botao-link" type="submit">Conferir resposta</button>
+      </form>
+      <h3 class="retorno" tabindex="-1" aria-describedby="solucao-calcada" hidden>Resultado da resposta</h3>
+      <details class="solucao">
+        <summary>Ver a solução</summary>
+        <p id="solucao-calcada">Liberar o rebaixamento mantém o caminho contínuo para quem precisa dele para atravessar, como pessoas que usam cadeira de rodas ou andador.</p>
+        <p><a href="ruas.html">Leia sobre acessibilidade nas ruas</a></p>
+      </details>
+      <button class="botao-link avancar" type="button" hidden>Próxima situação</button>
+    </article>
+
+    <article class="situacao">
+      <h2 tabindex="-1" aria-describedby="andamento">Um link para o calendário</h2>
+      <p>No site da escola, vários avisos têm um link chamado “Clique aqui”. Só um deles leva ao calendário escolar.</p>
+      <form hidden>
+        <fieldset>
+          <legend>Qual nome deixa o destino mais claro?</legend>
+          <label class="opcao"><input type="radio" name="resposta" value="correta" required> Consultar o calendário escolar.</label>
+          <label class="opcao"><input type="radio" name="resposta" value="abrir"> Abrir agora.</label>
+          <label class="opcao"><input type="radio" name="resposta" value="ver"> Ver mais informações.</label>
+        </fieldset>
+        <button class="botao-link" type="submit">Conferir resposta</button>
+      </form>
+      <h3 class="retorno" tabindex="-1" aria-describedby="solucao-calendario" hidden>Resultado da resposta</h3>
+      <details class="solucao">
+        <summary>Ver a solução</summary>
+        <p id="solucao-calendario">O nome “Consultar o calendário escolar” informa o destino mesmo quando a pessoa encontra o link fora do contexto do aviso.</p>
+        <p><a href="internet.html">Leia sobre links e navegação</a></p>
+      </details>
+      <button class="botao-link avancar" type="button" hidden>Ver resultado</button>
+    </article>
+
+    <section class="placar" id="resultado-final" hidden>
+      <h2 tabindex="-1" aria-describedby="total-acertos">Resultado da atividade</h2>
+      <p id="total-acertos"></p>
+      <button class="botao-link" id="refazer" type="button">Refazer atividade</button>
+      <a class="voltar-temas" href="index.html#temas">Voltar aos temas</a>
+    </section>
+  </main>
+  <footer class="rodape">
+    <div class="container">
+      <p>TDE de Programação Web</p>
+      <a href="acessibilidade.html">Acessibilidade e fontes</a>
+    </div>
+  </footer>
+</body>
+</html>
